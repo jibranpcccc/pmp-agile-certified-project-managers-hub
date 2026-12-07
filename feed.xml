@@ -4,10 +4,17 @@
     <title>PMP &amp; Agile Certified Project Managers Hub</title>
     <link>https://pmp-agile-certified-project-managers-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 09:43:39 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:08:16 GMT</lastBuildDate>
     <atom:link href="https://pmp-agile-certified-project-managers-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                            <item>
+      <title>📅 Today's Fresh Pick: Rust Programming Language Discord (Discord)</title>
+      <link>https://discord.gg/rust-lang</link>
+      <guid isPermaLink="false">https://pmp-agile-certified-project-managers-hub.netlify.app/#pmp-agile-certified-project-managers-hub-discord-13-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 06:08:16 GMT</pubDate>
+      <description>Newly verified community added to PMP &amp; Agile Certified Project Managers Hub: Official community Discord server for the Rust programming language with dedicated channels for crates, async, and compiler work.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/rust Systems Programming (Reddit)</title>
       <link>https://www.reddit.com/r/rust/</link>
       <guid isPermaLink="false">https://pmp-agile-certified-project-managers-hub.netlify.app/#pmp-agile-certified-project-managers-hub-reddit-12-2026-12-06</guid>
@@ -173,13 +180,6 @@
       <link>https://discord.gg/linux</link>
       <guid isPermaLink="false">https://pmp-agile-certified-project-managers-hub.netlify.app/#pmp-agile-certified-project-managers-hub-discord-20261027-1-2026-11-02</guid>
       <pubDate>Mon, 02 Nov 2026 06:08:07 GMT</pubDate>
-      <description>Newly verified community added to PMP &amp; Agile Certified Project Managers Hub: Real-time support server for Linux server administration, bash scripting, systemd configurations, and package management.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Linux Users Community Discord (Discord)</title>
-      <link>https://discord.gg/linux</link>
-      <guid isPermaLink="false">https://pmp-agile-certified-project-managers-hub.netlify.app/#pmp-agile-certified-project-managers-hub-discord-20261027-1-2026-11-01</guid>
-      <pubDate>Sun, 01 Nov 2026 09:14:41 GMT</pubDate>
       <description>Newly verified community added to PMP &amp; Agile Certified Project Managers Hub: Real-time support server for Linux server administration, bash scripting, systemd configurations, and package management.</description>
     </item>
   </channel>
